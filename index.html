@@ -7,9 +7,59 @@
     <title>Shape Multiplier</title>
     <meta name="description" content="Import SVG shapes and multiply them with stackable Repeat, Mirror, Ring and Grid rules. Preview live on a canvas, animate the build-up, export PNG or SVG." />
     <link rel="canonical" href="https://shape-multiplier.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Shape Multiplier" />
+    <meta property="og:title" content="Shape Multiplier" />
+    <meta property="og:description" content="Import SVG shapes and multiply them with stackable Repeat, Mirror, Ring and Grid rules. Preview live on a canvas, animate the build-up, export PNG or SVG." />
+    <meta property="og:url" content="https://shape-multiplier.vercel.app/" />
+    <meta property="og:image" content="https://shape-multiplier.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A square spiral, an eight-leaf rosette and a tiled star pattern made with Shape Multiplier" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Shape Multiplier",
+        "url": "https://shape-multiplier.vercel.app/",
+        "description": "Import SVG shapes and multiply them with stackable Repeat, Mirror, Ring and Grid rules. Preview live on a canvas, animate the build-up, export PNG or SVG.",
+        "image": "https://shape-multiplier.vercel.app/og-image.png",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any (web browser)",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <section class="about" aria-labelledby="about-title">
+      <h2 id="about-title">What Shape Multiplier does</h2>
+      <p>Shape Multiplier turns one SVG shape into a pattern. Import a shape, stack transform rules on it, and watch the combined figure update live on the canvas. The shape's geometry is never edited: each rule only decides where the copies go.</p>
+      <h3>Rules</h3>
+      <ul>
+        <li><strong>Repeat</strong> makes a chain of copies, each one moved, rotated and scaled a step further than the last, for spirals and zooms.</li>
+        <li><strong>Mirror</strong> reflects the whole group horizontally, vertically or both, so the reflection sits beside the original.</li>
+        <li><strong>Ring</strong> places copies of the group on a circle, optionally turned to follow it, for rosettes and mandalas.</li>
+        <li><strong>Grid</strong> tiles the group in columns and rows with a gap, for wallpaper-style patterns.</li>
+      </ul>
+      <h3>How to use it</h3>
+      <ol>
+        <li>Drop an SVG file on the library (paths, rectangles, circles, ellipses, lines, polylines and polygons work), or load one of the built-in samples or presets.</li>
+        <li>Add rules in the Rules panel, tune them with the sliders, and reorder them; rules run top to bottom.</li>
+        <li>Use the timeline to scrub through the copies, or press play to animate the pattern building up.</li>
+        <li>Export the result as a PNG at 1&times;, 2&times; or 4&times;, or as a lossless SVG that you can import again.</li>
+      </ol>
+      <p>Undo and redo, keyboard shortcuts and autosave are built in. Everything runs in your browser; your shapes are not uploaded anywhere.</p>
+      <h3>Examples</h3>
+      <ul class="gallery">
+        <li><figure><img src="/examples/spiral.svg" width="240" height="240" alt="A square repeated 10 times, each copy turned 15 degrees and scaled 1.15 times, forming a spiral" loading="lazy" /><figcaption>Spiral: a square with one Repeat rule</figcaption></figure></li>
+        <li><figure><img src="/examples/rosette.svg" width="240" height="240" alt="Eight leaves placed on a ring, each turned to point outward, forming a rosette" loading="lazy" /><figcaption>Rosette: a leaf with a Ring of 8</figcaption></figure></li>
+        <li><figure><img src="/examples/tile.svg" width="240" height="240" alt="A star repeated into itself, mirrored into four quadrants and tiled three by three" loading="lazy" /><figcaption>Tile: a star with Repeat, Mirror and Grid</figcaption></figure></li>
+      </ul>
+    </section>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

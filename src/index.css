@@ -134,3 +134,16 @@ select.btn { padding: 4px 6px; }
   .stage, .timeline { width: 100%; }
   .toast { bottom: 8px; }
 }
+
+/* Static "about" section in index.html, below the app: crawlable text and example gallery */
+.about { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; line-height: 1.6; }
+.about h2 { font-size: 22px; margin: 0 0 12px; letter-spacing: -0.01em; }
+.about h3 { font-size: 16px; margin: 28px 0 8px; }
+.about p, .about li { color: var(--fg); }
+.about ul, .about ol { padding-left: 22px; }
+.about li + li { margin-top: 4px; }
+.about .gallery { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.about .gallery li { margin: 0; }
+.about figure { margin: 0; }
+.about img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.about figcaption { margin-top: 6px; font-size: 13px; color: var(--muted); }

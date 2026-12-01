@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#ffffff"/>
+  <defs>
+    <path id="fig_mx59cmgh_1" d="M10 10L90 10L90 90L10 90Z"/>
+  </defs>
+  <g id="layer_mx59cmgh_2" fill="none" stroke="#15202b" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#fig_mx59cmgh_1" transform="matrix(1.809518 0 0 1.809518 409.524118 409.524118)" stroke-width="0.829"/>
+    <use href="#fig_mx59cmgh_1" transform="matrix(2.010039 0.538588 -0.538588 2.010039 426.427474 372.568647)" stroke-width="0.7208"/>
+    <use href="#fig_mx59cmgh_1" transform="matrix(2.072474 1.196544 -1.196544 2.072474 456.203467 336.549113)" stroke-width="0.6268"/>
+    <use href="#fig_mx59cmgh_1" transform="matrix(1.945993 1.945993 -1.945993 1.945993 500 305.400669)" stroke-width="0.545"/>
+    <use href="#fig_mx59cmgh_1" transform="matrix(1.582429 2.740847 -2.740847 1.582429 557.920915 283.836202)" stroke-width="0.474"/>
+    <use href="#fig_mx59cmgh_1" transform="matrix(0.941994 3.51557 -3.51557 0.941994 628.678808 277.121767)" stroke-width="0.4121"/>
+    <use href="#fig_mx59cmgh_1" transform="matrix(0 4.185524 -4.185524 0 709.276213 290.723787)" stroke-width="0.3584"/>
+    <use href="#fig_mx59cmgh_1" transform="matrix(-1.245787 4.649342 -4.649342 -1.245787 794.756463 329.822277)" stroke-width="0.3116"/>
+    <use href="#fig_mx59cmgh_1" transform="matrix(-2.767678 4.793759 -4.793759 -2.767678 878.071834 398.695957)" stroke-width="0.271"/>
+    <use href="#fig_mx59cmgh_1" transform="matrix(-4.501201 4.501201 -4.501201 -4.501201 950.120078 500)" stroke-width="0.2356"/>
+    <use href="#fig_mx59cmgh_1" transform="matrix(-6.339746 3.660254 -3.660254 -6.339746 1000 633.974596)" stroke-width="0.2049"/>
+  </g>
+</svg>
