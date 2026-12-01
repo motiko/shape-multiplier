@@ -1,5 +1,7 @@
 # Shape Multiplier
 
+Live: https://shape-multiplier.vercel.app
+
 Upload SVG figures, stack transform rules, see the combined figure live on a canvas.
 Geometry is never edited: the engine only produces one placement matrix per copy.
 
